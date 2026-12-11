@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#13110e">
+  <title>Autonomy Stack — Portfolio</title>
+  <meta name="description" content="Portfolio: tailsitter VTOL, AI-native ground control, swarms, GPS-free navigation and flight firmware, built as one autonomy stack.">
+  <meta property="og:title" content="Autonomy Stack — Portfolio">
+  <meta property="og:description" content="From the operator's hand to the airframe: {{COUNT}} connected projects across {{LAYERS}} layers.">
+  <meta property="og:image" content="https://sanjaysparker27.github.io/SanjaySparker27/images/banner.png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script src="script.js?v=5" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#stack">Skip to the stack</a>
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <header class="top">
+    <a class="mark" href="./">Autonomy stack<span>/ portfolio</span></a>
+    <nav aria-label="Main">
+      <a href="#kestral-feature">KESTRAL-10K</a>
+      <a href="#aigis">AIGIS</a>
+      <a href="#journey">Journey</a>
+      <a href="#stack">Stack</a>
+      <a href="https://github.com/SanjaySparker27">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-roledescription="carousel" aria-label="Featured work">
+      <div class="slides">
+        <article class="slide theme-kestral is-on" data-theme="kestral" aria-roledescription="slide" aria-label="1 of 4">
+          <div class="slide-bg"><img src="images/kestral-flight.jpg" alt="" width="1920" height="1080"></div>
+          <div class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i><span>Real flight · wing mode</span></div>
+          <div class="slide-copy">
+            <p class="eyebrow">Flight tested · Bangalore</p>
+            <h1 class="sans">KESTRAL-10K</h1>
+            <p class="sub">Electric VTOL · quad tailsitter</p>
+            <dl class="nums">
+              <div><dd>168<small>km/h</small></dd><dt>Top speed, logged</dt></div>
+              <div><dd>6.7<small>km</small></dd><dt>First flight</dt></div>
+              <div><dd>0<small>runway</small></dd><dt>Vertical launch</dt></div>
+            </dl>
+            <a class="go" href="#kestral-feature">See the aircraft ↓</a>
+          </div>
+        </article>
+        <article class="slide theme-aigis" data-theme="aigis" aria-roledescription="slide" aria-label="2 of 4">
+          <div class="slide-bg"><img src="images/aigis-fly-3d.jpg" alt="" width="1600" height="1000"></div>
+          <div class="slide-copy">
+            <p class="eyebrow"><img class="mini-logo" src="images/aigis-logo.png" alt="" width="22" height="22"> AIGIS · ground control &amp; autonomy</p>
+            <h1>One operator.<br>Every vehicle.<br>Plain words<span>.</span></h1>
+            <dl class="nums">
+              <div><dd>1</dd><dt>Operator, whole fleet</dt></div>
+              <div><dd>2</dd><dt>Autopilot families</dt></div>
+              <div><dd>4</dd><dt>Domains</dt></div>
+              <div><dd>0</dd><dt>Internet in the field</dt></div>
+            </dl>
+            <a class="go" href="#aigis">Inside AIGIS ↓</a>
+          </div>
+        </article>
+        <article class="slide theme-ego" data-theme="ego" aria-roledescription="slide" aria-label="3 of 4">
+          <div class="slide-bg"><img src="images/egosight-viewer.jpg" alt="" width="1400" height="615"></div>
+          <div class="slide-copy">
+            <p class="eyebrow">EGO-SIGHT · navigation without GPS</p>
+            <h1 class="sans">GPS jammed.<br>It keeps flying on what it sees.</h1>
+            <dl class="nums">
+              <div><dd>1.2<small>m</small></dd><dt>Median position error</dt></div>
+              <div><dd>0.4<small>s</small></dd><dt>To catch a GPS spoof</dt></div>
+              <div><dd>17–24<small>Hz</small></dd><dt>Position updates</dt></div>
+            </dl>
+            <a class="go" href="#egosight">How it holds position ↓</a>
+          </div>
+        </article>
+        <article class="slide theme-stack" data-theme="stack" aria-roledescription="slide" aria-label="4 of 4">
+          <canvas id="hero-canvas" aria-hidden="true"></canvas>
+          <div class="slide-copy">
+            <p class="eyebrow">Portfolio · robotics &amp; autonomy</p>
+            <h1>Autonomy, from the operator's hand to the airframe<span>.</span></h1>
+            <p class="lede">Airframes, ground control, AI, perception, GPS-free navigation and flight firmware, built as one stack. Every project here feeds another.</p>
+            <dl class="nums">
+              <div><dd>{{COUNT}}</dd><dt>Projects</dt></div>
+              <div><dd>{{LAYERS}}</dd><dt>Layers</dt></div>
+              <div><dd>Air · Ground · Sea · Subsea</dd><dt>Domains</dt></div>
+            </dl>
+            <a class="go" href="#stack">Explore the stack ↓</a>
+          </div>
+        </article>
+      </div>
+      <div class="hero-ctl">
+        <button class="arrow" data-step="-1" aria-label="Previous theme">←</button>
+        <div class="dots" role="tablist" aria-label="Choose a theme">
+          <button role="tab" aria-selected="true" data-i="0">Tailsitter</button>
+          <button role="tab" aria-selected="false" data-i="1">AIGIS</button>
+          <button role="tab" aria-selected="false" data-i="2">GPS-free</button>
+          <button role="tab" aria-selected="false" data-i="3">Stack</button>
+        </div>
+        <button class="arrow" data-step="1" aria-label="Next theme">→</button>
+      </div>
+    </section>
+
+    <!-- KESTRAL-10K: tailsitter focus -->
+    <section class="kestral" id="kestral-feature" aria-labelledby="k-title">
+      <div class="k-head">
+        <p class="eyebrow k-eyebrow">Tailsitter · electric VTOL</p>
+        <h2 id="k-title" class="sans">Tailsitter swarms that watch, decide and intercept.</h2>
+        <p class="lede">Launches straight up, cruises on its wings, decides on board. No pilot, no runway, no GPS needed.</p>
+        <ul class="tags"><li>Fully autonomous</li><li>AI-driven</li><li>Swarm-native</li><li>GPS-denied ready</li><li>Runway-free</li></ul>
+      </div>
+      <div class="k-grid">
+        <figure class="k-air"><img src="images/kestral-render.jpg" alt="KESTRAL-10K quad tailsitter render" width="1040" height="710"></figure>
+        <table class="spec">
+          <caption>KESTRAL-10K · design specification</caption>
+          <tbody>
+            <tr><th>Flight time</th><td class="hi">50–70 min</td></tr>
+            <tr><th>Range</th><td>70–100 km</td></tr>
+            <tr><th>Cruise speed</th><td>80–94 km/h</td></tr>
+            <tr><th>Hover time</th><td>40 min</td></tr>
+            <tr><th>Launch</th><td class="hi">Vertical · no runway</td></tr>
+            <tr><th>Take-off mass</th><td>8.4 kg</td></tr>
+            <tr><th>Payload</th><td class="hi">Up to 5 kg</td></tr>
+            <tr><th>Sensor</th><td>EO/IR gimbal · edge AI detect + track</td></tr>
+            <tr><th>Span · wing area</th><td>1.30 m · 0.448 m²</td></tr>
+            <tr><th>Airframe</th><td>Quad tailsitter · electric VTOL</td></tr>
+            <tr><th>Navigation</th><td>GNSS + EGO-SIGHT camera positioning</td></tr>
+            <tr><th>Ground control</th><td class="hi">AIGIS GCS · goal-based autonomy</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fine">Design figures. Endurance and range testing in progress.</p>
+
+      <div class="k-flight">
+        <figure class="k-photo"><img src="images/kestral-close.jpg" alt="KESTRAL-10K in wing-mode flight, real footage" width="1600" height="900"><figcaption>Real flight · wing mode · 02 Dec 2026</figcaption></figure>
+        <div class="k-log">
+          <p class="eyebrow k-eyebrow">From the flight log · 02 Dec 2026</p>
+          <h3>One aircraft, two ways to fly.<br><span>Lifts off vertical. Cruises on the wing.</span></h3>
+          <dl class="log">
+            <div><dt>Top ground speed, logged</dt><dd>168 km/h</dd></div>
+            <div><dt>First flight distance</dt><dd>6.7 km</dd></div>
+            <div><dt>Airborne</dt><dd>5 min 31 s</dd></div>
+            <div><dt>On the wing</dt><dd>3 min 37 s</dd></div>
+            <div><dt>Transitions</dt><dd>2</dd></div>
+            <div><dt>Motor saturation</dt><dd>0%</dd></div>
+          </dl>
+        </div>
+      </div>
+      <figure class="k-track"><img src="images/kestral-tracking.jpg" alt="Grid of real flight frames with the aircraft tracked in each" width="1600" height="675"><figcaption>Real footage · the aircraft tracked frame by frame</figcaption></figure>
+
+      <div class="k-goal">
+        <p class="eyebrow k-eyebrow">AIGIS autonomy · human on the loop</p>
+        <h3 class="sans">Give the goal. KESTRAL-10K does the rest.</h3>
+        <ol class="flow">
+          <li><b>01</b><strong>Goal</strong><span>Typed or spoken.</span></li>
+          <li><b>02</b><strong>Sign</strong><span>Area, height, battery.</span></li>
+          <li><b>03</b><strong>Plan</strong><span>Routes and sectors.</span></li>
+          <li><b>04</b><strong>Fly</strong><span>Re-plans what is left.</span></li>
+          <li><b>05</b><strong>Report</strong><span>Every step logged.</span></li>
+        </ol>
+        <div class="duo">
+          <div><p class="eyebrow k-eyebrow">Link lost</p><h4>The onboard brain takes over</h4><p>Finishes the job it was given, then comes home.</p></div>
+          <div><p class="eyebrow k-eyebrow">Guardian</p><h4>A rule-checker on every order</h4><p>Height, fence, battery, spacing. Arming needs a human.</p></div>
+        </div>
+        <p class="fine">Onboard control in 2.0–3.3 s after link loss. 104 of 104 unsafe commands refused.</p>
+      </div>
+    </section>
+
+    <!-- AIGIS -->
+    <section class="flagship" id="aigis" aria-labelledby="aigis-title">
+      <div class="a-head">
+        <img class="a-logo" src="images/aigis-logo.png" alt="AIGIS logo" width="96" height="96">
+        <div>
+          <p class="eyebrow">Flagship · ground control &amp; autonomy</p>
+          <h2 id="aigis-title">AIGIS<span>.</span></h2>
+          <p class="lede">One operator. Every vehicle. Plain words.</p>
+        </div>
+        <span class="vis vis-private">Private · features only</span>
+      </div>
+      <div class="pillars">
+        <div><h3>Command</h3><p>Every linked vehicle on one 3D screen: telemetry, video, controls and missions together.</p></div>
+        <div><h3>Autonomy</h3><p>Give a goal in plain words. AIGIS plans it, flies it, re-plans it and reports back.</p></div>
+        <div><h3>Safety</h3><p>Every order, from a person or the AI, is checked against the live vehicle before it is sent.</p></div>
+      </div>
+      <dl class="kv">
+        <div><dt>Domains</dt><dd>Air · land · sea surface · subsurface</dd></div>
+        <div><dt>Autopilots</dt><dd>ArduPilot and PX4, same controls</dd></div>
+        <div><dt>Vehicles</dt><dd>Multirotor, fixed-wing, VTOL, rover, vessel</dd></div>
+        <div><dt>Fleet</dt><dd>Single aircraft to large swarms</dd></div>
+        <div><dt>Connectivity</dt><dd>Radio, serial, network, mesh; offline-ready</dd></div>
+        <div><dt>Interop</dt><dd>MAVLink · ROS 2 · CoT/TAK · AIS/NMEA</dd></div>
+      </dl>
+
+      <div class="gallery">
+        <figure class="g-wide"><img src="images/aigis-fly-3d.jpg" alt="AIGIS 3D map with a copter's flight path and geofence over real terrain" width="1600" height="1000" loading="lazy"><figcaption>Photoreal 3D terrain · live fleet</figcaption></figure>
+        <figure><img src="images/aigis-photoreal.jpg" alt="Close 3D view of a guided copter over a coastline" width="1600" height="865" loading="lazy"><figcaption>3D flight view</figcaption></figure>
+        <figure><img src="images/aigis-swarm.jpg" alt="AIGIS swarm control panel with formation and leader election" width="1600" height="1000" loading="lazy"><figcaption>Swarm control</figcaption></figure>
+        <figure><img src="images/aigis-video-cv.jpg" alt="On-board detection boxes on aerial video next to the map" width="1600" height="1000" loading="lazy"><figcaption>On-board detection, no cloud</figcaption></figure>
+        <figure><img src="images/aigis-mission-survey.jpg" alt="Survey mission grid drawn on a satellite map" width="1600" height="1000" loading="lazy"><figcaption>Mission planning</figcaption></figure>
+        <figure><img src="images/aigis-smart-path.jpg" alt="Smart route avoiding terrain and buildings" width="1600" height="1000" loading="lazy"><figcaption>Smart routes</figcaption></figure>
+        <figure class="g-span2"><img src="images/aigis-route-agl.jpg" alt="Route with height above ground at every waypoint" width="1600" height="865" loading="lazy"><figcaption>Terrain-aware altitude</figcaption></figure>
+        <figure class="g-dock"><img src="images/aigis-dock.jpg" alt="Drone over a docking station landing marker" width="788" height="1100" loading="lazy"><figcaption>Precision landing on a dock</figcaption></figure>
+      </div>
+
+      <div class="feature-groups">
+        <div class="fg">
+          <p class="eyebrow">AI inside AIGIS</p>
+          <h3>AI that flies with you.</h3>
+          <p class="fg-lede">Ask, command or hand over a whole objective. The AI works through the same safety checks as the operator, and a human stays on the loop.</p>
+          <ul class="fl">
+            <li><b>AI copilot</b>Ask about the live fleet, or type an instruction and watch it planned and carried out.</li>
+            <li><b>Objective autonomy</b>Hand over a whole job: survey, search, patrol, inspect. It splits the work across vehicles.</li>
+            <li><b>Voice command</b>Hands-free control that reads back every flight action and waits for confirm.<em>0.66 s to act</em></li>
+            <li><b>Detect and track</b>On-board object detection; click a target and the camera holds it.<em>No cloud needed</em></li>
+            <li><b>Onboard brain</b>If the ground link is cut, the aircraft finishes its task and hands control back.<em>2.0–3.3 s handover</em></li>
+            <li><b>Swarm intelligence</b>Formations, leader election, task sharing and spacing as one behaviour.<em>15 formations</em></li>
+            <li><b>Satellite change</b>Finds what changed on the ground and turns it into a survey task.</li>
+            <li><b>Photo geolocation</b>Works out where a photo or video frame was taken.</li>
+            <li><b>Courses of action</b>Proposes alternative plans for the commander to compare and pick.</li>
+          </ul>
+        </div>
+        <div class="fg">
+          <p class="eyebrow">Fleet &amp; missions</p>
+          <h3>From one drone to a swarm.</h3>
+          <p class="fg-lede">Plan surveys, patrols and deliveries; launch, fly and recover a whole fleet from one seat.</p>
+          <ul class="fl">
+            <li><b>Swarm control</b>Formation, leader election, task allocation, separation monitor.</li>
+            <li><b>Mission planning</b>Survey grids, orbits, corridors, structure scans.</li>
+            <li><b>Scheduled monitoring</b>One signature authorises a series of unattended patrols, 24/7.</li>
+            <li><b>Smart routes</b>Click a point; the route avoids terrain, buildings, zones and other aircraft.</li>
+            <li><b>Group commands</b>Take off, hold, return or land the whole selection at once.</li>
+            <li><b>Land, drop, continue</b>Land, release a payload and carry on with the route.</li>
+            <li><b>Precision landing</b>Holds over a landing marker, even on a moving deck.</li>
+            <li><b>Debrief and review</b>Replay any flight; the AI explains what happened in the log.</li>
+          </ul>
+        </div>
+        <div class="fg">
+          <p class="eyebrow">Safety &amp; resilience</p>
+          <h3>Built for contested skies.</h3>
+          <p class="fg-lede">Rules the AI cannot override, alerts in plain language, and a full record of every decision.</p>
+          <ul class="fl">
+            <li><b>Guardian</b>Height, geofence, battery, speed, spacing and command-rate limits on every order.</li>
+            <li><b>Spoof detection</b>Spots a spoofed GPS and holds the vehicle before the autopilot notices.<em>0.45 s</em></li>
+            <li><b>Jamming detection</b>Detects lost or degraded satellite reception.<em>0.44 s</em></li>
+            <li><b>Air-traffic avoid</b>Steps aside from crewed aircraft on a collision course, then resumes.<em>1.05 s to act</em></li>
+            <li><b>Wind-aware reserve</b>Raises the return-home battery reserve automatically in strong wind.</li>
+            <li><b>Tamper-evident log</b>Every decision is written to a chained audit record for review.</li>
+          </ul>
+          <dl class="big4">
+            <div><dd>104/104</dd><dt>Unsafe AI commands refused</dt></div>
+            <div><dd>0</dd><dt>Wrong-vehicle voice commands</dt></div>
+            <div><dd>11</dd><dt>National altitude profiles</dt></div>
+            <div><dd>20 s</dd><dt>Silent-operator return</dt></div>
+          </dl>
+          <dl class="rules">
+            <div><dt>Arming</dt><dd>Always confirmed by a human</dd></div>
+            <div><dt>Operator override</dt><dd>Sticks always win over automation</dd></div>
+            <div><dt>Lost link</dt><dd>Vehicle kept on screen, resumes on reconnect</dd></div>
+            <div><dt>Airspace</dt><dd>Aircraft, drone ID and ship traffic on one map</dd></div>
+          </dl>
+        </div>
+      </div>
+      <nav class="links" aria-label="Connected projects"><span>Connects to</span>{{AIGIS_CHIPS}}</nav>
+    </section>
+
+
+    <section class="journey" id="journey" aria-labelledby="j-title">
+      <div class="j-head">
+        <p class="eyebrow">Experience &amp; journey</p>
+        <h2 id="j-title">From the field<br>to the founder’s bench<span>.</span></h2>
+        <p class="lede">Founder in robotics and autonomy. Four-plus years taking unmanned systems from the bench to the field: avionics for defense UAS programs, GNC, RF links, fleet operations, and now an AI-native ground control station and a flight-tested tailsitter.</p>
+        <dl class="xp">
+          <div><dd>4+ yrs</dd><dt>Unmanned systems, Apr 2022 to now</dt></div>
+          <div><dd>100+</dd><dt>UAVs built and configured</dt></div>
+          <div><dd>4</dd><dt>Defense UAS programs, avionics</dt></div>
+          <div><dd>50+</dd><dt>Commercial missions led, &gt;99% reliable</dt></div>
+        </dl>
+        <ul class="areas">
+          <li>Multirotor, coax and tailsitter VTOL</li><li>ArduPilot &amp; PX4 firmware</li><li>FOC actuators</li>
+          <li>VIO &amp; GPS-free navigation</li><li>Visual tracking</li><li>Swarm coordination</li><li>Agentic AI with safety gates</li>
+        </ul>
+      </div>
+      <ol class="tl">
+        <li class="role"><time>Apr 2022 – Apr 2023</time><h3>UAV Engineer</h3><p class="org">AIC-PECF · Atal Incubation Centre, Puducherry</p><p>Hybrid VTOL delivery quad: 12 kg payload, 70-minute endurance, LiDAR obstacle avoidance. Velodyne LiDAR + EO/IR sensor fusion for GPS-free localisation; a 900 MHz RHCP antenna for 20 km+ links; 20 km autonomous delivery missions across the Western Ghats.</p></li>
+        <li class="role"><time>Apr – Jun 2023</time><h3>Flash Animator</h3><p class="org">Blender · apprenticeship</p><p>Animated and simulated vehicle concepts in Blender, including an aquatic rover and an aircraft render study.</p></li>
+        <li class="role"><time>Jun – Sep 2023</time><h3>UAV Operations Head</h3><p class="org">Garuda Aerospace · Shillong</p><p>Led the North-East branch: 50+ commercial missions in cadastral mapping, infrastructure inspection and environmental monitoring at &gt;99% operational reliability, with the SOPs and failure reporting behind it.</p></li>
+        <li class="role"><time>Oct – Dec 2023</time><h3>Robotics Engineer · Guidance, Navigation &amp; Control</h3><p class="org">Autosky Aerospace · Bengaluru</p><p>50-minute surveillance multicopter on a mesh network with YOLO runway-debris detection; visual-inertial odometry on Jetson Orin NX under 100 ms; TECS tuning and a CFD-checked airfoil; 20+ autonomous missions at &gt;95% success.</p></li>
+        <li class="role"><time>Jan – Sep 2024</time><h3>System Engineer</h3><p class="org">Autosky Aerospace · Bengaluru</p><p>Custom patch antennas and RF front ends from full link-budget models: about 40% more operating range, verified in field tests.</p></li>
+        <li class="role major"><time>Oct 2024 – Dec 2025</time><h3>System Developer → Lead UAV Developer, Avionics</h3><p class="org">Zebu Intelligent Systems · Hyderabad</p><p>Owned the avionics lifecycle across four defense UAS programs. Maritime surveillance UAS with ship-relative landing; tandem-wing loitering airframe integration; GPS-denied local and global navigation with RTK and anti-jamming; FMEA and SITL regression to &gt;95% mission success.</p></li>
+        <li class="role major"><time>Jan 2026 – now</time><h3>Founder</h3><p class="org">Robotics &amp; autonomy · Bengaluru</p><p>Leading product and engineering across humanoid robotics, custom hardware and AI-native autonomy, owning hardware end to end from first-principles design to fielded systems. Programs include a cycloidal actuator, a strike fixed-wing and an interceptor UAS; alongside, PX4 firmware R&amp;D across four workstreams.</p></li>
+        <li><time>Feb – Apr 2026</time><h3>Firmware &amp; builder tools</h3><p>Hexacopter-pusher firmware, HURL throw-to-launch, Gazebo on Apple Silicon, CyberConvert and the Drone Builder's Bible.</p><a href="#hurl">HURL</a> <a href="#micoair">MicoAir firmware</a></li>
+        <li><time>May 2026</time><h3>MANTIS visual tracking</h3><p>Persistent pan/tilt tracking with identity held through drops.</p><a href="#mantis">MANTIS Painter</a></li>
+        <li class="major"><time>Jun 2026</time><h3>AIGIS begins</h3><p>An AI-native ground control station: one operator, every vehicle, plain words.</p><a href="#aigis">AIGIS</a></li>
+        <li><time>Sep 2026</time><h3>SPARKK radio ground station</h3><p>Telemetry screens and setup tools in the pilot's hand.</p><a href="#sparkk">SPARKK</a></li>
+        <li class="major"><time>Oct 2026</time><h3>AIGIS goes multi-domain</h3><p>Fleet, swarm, Guardian safety gate, copilot and 3D terrain in one app; 3,683 commits to v0.17.37 by December.</p><a href="#stack">The stack</a></li>
+        <li><time>Oct – Nov 2026</time><h3>Seeing without GPS</h3><p>EGO-SIGHT camera positioning, SIGHTHOLD target tracking, 173 agent skills and a Y6 coax taken from SITL to the bench.</p><a href="#egosight">EGO-SIGHT</a> <a href="#y6">Y6</a></li>
+        <li class="major hot"><time>02 Dec 2026</time><h3>KESTRAL-10K flies</h3><p>Quad tailsitter VTOL flight-tested in Bangalore: 168 km/h logged, 6.7 km, two clean transitions.</p><a href="#kestral-feature">KESTRAL-10K</a></li>
+        <li><time>Dec 2026</time><h3>EGO-TRACK</h3><p>Lock a ground vehicle from the gimbal and follow it, with or without GPS.</p><a href="#egotrack">EGO-TRACK</a></li>
+      </ol>
+    </section>
+    <section class="stackmap" id="stack" aria-labelledby="stack-title">
+      <div class="section-head">
+        <p class="eyebrow">The stack</p>
+        <h2 id="stack-title">How the work connects<span>.</span></h2>
+        <p>Six layers, one system. Hover or focus a project to see what it feeds; select it to jump to its card.</p>
+      </div>
+      <div class="graph" id="graph" role="group" aria-label="Project connection map"></div>
+      <p class="legend"><span class="lg lg-public"></span>Public repo <span class="lg lg-private"></span>Private, features only <span class="lg lg-flight"></span>Flight-tested <span class="lg lg-page"></span>Live page or design</p>
+    </section>
+{{SECTIONS}}
+
+    <section class="closing" aria-labelledby="close-title">
+      <h2 id="close-title">Source where it can be public.<br>Capability where it can't<span>.</span></h2>
+      <p>Private projects are described by what they do, never by how. Public repositories are open to read and run.</p>
+      <a class="cta" href="https://github.com/SanjaySparker27?tab=repositories">All public repositories ↗</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Autonomy stack / portfolio</span>
+    <a href="#">Back to top ↑</a>
+  </footer>
+
+  <script id="graph-data" type="application/json">{{GRAPH}}</script>
+</body>
+</html>

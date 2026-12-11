@@ -1,11 +1,9 @@
-# Project portfolio design
+# Autonomy stack portfolio design
 
-Editorial project index: warm paper, dark ink, quiet rules, one large real project image. Project source links lead; employment, skill inventories and visitor counters are absent.
+Warm noir canvas, ivory type, one pale-gold accent, hairline rules, corner ticks. Each hero theme brings its own accent:
+KESTRAL graphite sky + orange (#f0793a), AIGIS noir + gold (#d9bf86), EGO-SIGHT deep teal + teal (#4fd1b5), stack noir + gold.
 
-- Background: #f5f3ed. Text: #242824. Secondary: #62665d. Rule: #cecec3.
-- Accent: #a83c22. Featured surface: #e4e8de.
-- Typeface: Manrope, 400–800. Display 43–90px; section headings 30–44px; body 13–19px.
-- Desktop: 64px gutters, 1600px maximum shell. Mobile: 22px gutters below 700px.
-- Rows and typography carry the project directory; category buttons filter without hiding content when JavaScript is unavailable.
-- Keyboard-visible focus rings, skip link, live result counts, and reduced-motion support.
-- Real MANTIS screenshot sourced from SanjaySparker27/mantis_painter, docs/assets/nose_camera_dynamic.jpg. It depicts simulation, not hardware performance.
+- Type: Bodoni Moda (moments), Inter (UI, 800 for aircraft names), JetBrains Mono (labels, specs).
+- Hero: four rotating themes, 7 s, pause on hover/focus, no auto-rotate with reduced motion.
+- Connection map: SVG from the project graph; nodes ordered per lane to cut crossings; hover/focus lights edges.
+- Media: real flight footage, real AIGIS screenshots (docs/media/screens), KESTRAL render and specs from the brochure.
